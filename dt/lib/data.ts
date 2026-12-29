@@ -1,5 +1,5 @@
 // Edit site content here. Empty contact values show as placeholders.
-export const contact={whatsapp:"" /* digits with country code */,email:"",linkedin:"",instagram:"",booking:"" /* Cal.com or Calendly URL */};
+export const contact={whatsapp:"919666699553",email:"iamteja1610@gmail.com",linkedin:"https://www.linkedin.com/in/naga-chakra-swamy-anisetti-03361b2a4",instagram:"https://www.instagram.com/unknown_.ediitz?bqrl=djl2N3pzNXo5ZHc=",booking:""};
 export const divisions=[
 {id:"technologies",name:"DT Technologies",verb:"We build",color:"#4f7cff",text:"Websites, apps and software shaped around how your business works.",tools:"Next.js, React, TypeScript, Node.js, Kotlin, Swift, Figma",services:[
 ["Website Development","Fast, search-ready sites that explain your offer","Credibility and more enquiries","Page design, build, SEO setup, launch"],
