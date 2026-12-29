@@ -1,0 +1,4 @@
+import {PageHead,Section,Cards,Cta} from "@/components/ui";
+export const metadata={title:"Services"};
+import Link from "next/link";import {divisions} from "@/lib/data";
+export default function P(){return <><PageHead title="Services that build, create and grow." text="Pick one service or combine all three divisions."/>{divisions.map(d=><div key={d.id} id={d.id}><Section title={d.name}><p className="muted -mt-5 mb-8">{d.text}<br/>Tools may include {d.tools}.</p><div className="grid gap-5 md:grid-cols-2">{d.services.map(([t,desc,benefit,deliver])=><article key={t} className="card"><h3 className="text-xl font-semibold" style={{color:d.color}}>{t}</h3><p className="mt-2">{desc}.</p><p className="muted mt-3 text-sm"><b>Benefit:</b> {benefit}.<br/><b>We deliver:</b> {deliver}.</p><Link className="btn-alt mt-5" href={`/contact?service=${encodeURIComponent(t)}`}>Get a Quote</Link></article>)}</div></Section></div>)}<Cta/></>}

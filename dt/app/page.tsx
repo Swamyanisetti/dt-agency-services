@@ -1,0 +1,7 @@
+import Link from "next/link";import {Hero,Section,Cards,Faq,Cta} from "@/components/ui";import Gallery from "@/components/gallery";import {divisions} from "@/lib/data";
+export default function Home(){return <><Hero/>
+<Section title="Three divisions, one partner"><div className="grid gap-5 md:grid-cols-3">{divisions.map(d=><Link key={d.id} href={`/services#${d.id}`} className="card border-t-4 transition hover:-translate-y-1" style={{borderTopColor:d.color}}><h3 className="text-xl font-semibold">{d.name}</h3><p className="muted mt-3">{d.text}</p></Link>)}</div></Section>
+<Section title="Featured services"><Cards items={divisions.flatMap(d=>[d.services[0],d.services[2]]).map(s=>[s[0],s[1]])}/></Section>
+<Section title="Selected concept projects"><Gallery filter={false}/><Link href="/work" className="btn-alt mt-6">See all projects</Link></Section>
+<Section title="Why choose DT Agency Services?"><Cards items={[["One connected team","Technology, design and marketing planned together."],["Clear scope first","Deliverables, price and timeline agreed before work begins."],["Direct communication","Regular updates and feedback points throughout."]]}/></Section>
+<Section title="Our working process"><ol className="grid gap-5 md:grid-cols-4">{["Discover your goals","Plan and design","Build and review","Launch and improve"].map((s,i)=><li key={s} className="border-t border-blue pt-4"><b className="block text-2xl">{i+1}</b>{s}</li>)}</ol></Section><Faq/><Cta/></>}

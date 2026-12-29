@@ -1,0 +1,4 @@
+import {PageHead,Section,Cards,Cta} from "@/components/ui";
+export const metadata={title:"Our Team"};
+import {team} from "@/lib/data";import {UserRound} from "lucide-react";import Image from "next/image";
+export default function P(){return <><PageHead title="The people behind the work." text="Team profiles are being prepared."/><div className="wrap grid gap-5 py-12 sm:grid-cols-2 lg:grid-cols-4">{team.map(m=><article key={m.role} className="card">{m.photo?<Image src={m.photo} alt={m.name} width={400} height={400} className="aspect-square rounded-xl object-cover"/>:<div className="grid aspect-square place-items-center rounded-xl bg-blue/20"><UserRound size={56}/></div>}<h2 className="mt-4 font-semibold">{m.name}</h2><p className="text-sm text-blue-300">{m.role}</p><p className="muted mt-2 text-sm">{m.bio}</p></article>)}</div></>}

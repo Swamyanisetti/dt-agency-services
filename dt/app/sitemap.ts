@@ -1,0 +1,1 @@
+export default function s(){const u=process.env.NEXT_PUBLIC_SITE_URL||"http://localhost:3000";return ["","/about","/services","/work","/team","/careers","/contact","/privacy","/terms"].map(p=>({url:u+p}))}

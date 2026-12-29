@@ -1,0 +1,7 @@
+import {PageHead,Section,Cards,Cta} from "@/components/ui";
+export const metadata={title:"About Us"};
+export default function P(){return <><PageHead title="Your Digital Growth Partner." text="DT Agency Services is a growing digital solutions startup based in India, serving businesses, entrepreneurs, startups and organizations at home and abroad."/>
+<Section title="Our story"><p className="muted max-w-2xl">Businesses often juggle separate vendors for software, design and marketing. DT Agency Services brings the three together, so what we build looks right and reaches people.</p></Section>
+<Section title="Mission and vision"><Cards items={[["Mission","Help businesses grow with useful technology, thoughtful design and honest marketing."],["Vision","To become a trusted global digital agency."]]}/></Section>
+<Section title="Core values"><Cards items={[["Honesty","Realistic advice and no invented results."],["Craft","Care in the details users notice."],["Ownership","We follow through on what we agree."],["Learning","We keep our skills current."],["Partnership","Your goals guide our decisions."]]}/></Section>
+<Section title="Our approach and why work with us"><Cards items={[["Start with the problem","We understand the goal before proposing tools."],["Work in visible stages","You review progress and steer early."],["Plan beyond launch","Support and growth options are discussed upfront."]]}/></Section><Cta/></>}

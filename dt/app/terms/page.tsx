@@ -1,0 +1,3 @@
+import {PageHead,Section,Cards,Cta} from "@/components/ui";
+export const metadata={title:"Terms of Use"};
+export default function P(){return <><PageHead title="Terms of Use" text="Template: have it reviewed legally before launch."/><Section title="Using this website"><Cards items={[["Information","Content is general and is not a binding offer."],["Projects","Paid work is governed by a separate written agreement."],["Concept work","Portfolio concepts are demonstrations only."],["Ownership","Site content belongs to DT Agency Services or its licensors."],["Liability","[Add limitation of liability]."],["Governing law","[Add jurisdiction in India]."]]}/></Section></>}

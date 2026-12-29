@@ -1,0 +1,5 @@
+import "@fontsource-variable/sora";import "./globals.css";import type {Metadata} from "next";import {GoogleAnalytics} from "@next/third-parties/google";
+import {Header,Footer,Motion} from "@/components/ui";
+const url=process.env.NEXT_PUBLIC_SITE_URL||"http://localhost:3000",description="IT services, software development, digital marketing and creative solutions from India for businesses worldwide.";
+export const metadata:Metadata={metadataBase:new URL(url),title:{default:"DT Agency Services | Your Digital Growth Partner",template:"%s | DT Agency Services"},description,openGraph:{siteName:"DT Agency Services",type:"website",description}};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="en" data-scroll-behavior="smooth"><body><a href="#main" className="sr-only focus:not-sr-only">Skip to content</a><Motion><Header/><main id="main">{children}</main><Footer/></Motion>{process.env.NEXT_PUBLIC_GA_ID&&<GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID}/>}</body></html>}
